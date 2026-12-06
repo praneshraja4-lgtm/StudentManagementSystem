@@ -1,0 +1,21 @@
+# Java build files
+**/target/
+**/build/
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# IDE files
+.idea/
+**/.idea/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Windows files
+Thumbs.db
+.DS_Store
